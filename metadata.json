@@ -1,0 +1,6 @@
+{
+  "name": "WIZAVS",
+  "description": "Comercio electrónico ciberpunk multimodal del año 2026. Tienda tecnológica futurista especializada en Realidad Aumentada, Realidad Virtual, Audio Inmersivo y Equipamiento Gamer Premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
